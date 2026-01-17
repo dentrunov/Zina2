@@ -1,0 +1,4 @@
+/__pycache__/*
+/.venv/*
+/mydb.db
+/config.py
